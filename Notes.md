@@ -1,4 +1,4 @@
-# Candidate Simulators
+# Candidate Libraries and Simulation Environments
 * Python Robotics Toolbox
   * MATLAB Robotics Toolbox reincarnated
 * MoveIt  
