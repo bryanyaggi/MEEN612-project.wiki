@@ -1,9 +1,9 @@
 # Candidate Simulators
 * Python Robotics Toolbox
-  ** MATLAB Robotics Toolbox reincarnated
+  * MATLAB Robotics Toolbox reincarnated
 * MoveIt  
-  ** ROS
-  ** Might be difficult to implement computed torque control
+  * ROS
+  * Might be difficult to implement computed torque control
 * CoppeliaSim  
   ** Used by Modern Robotics course
 
